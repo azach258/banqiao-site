@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://banqiao.rongstyle.com/sitemap.xml
