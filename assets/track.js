@@ -21,7 +21,8 @@ window.dataLayer = window.dataLayer || [];
         },
         // 第三方工具：ID 為空就不載入任何腳本（ID 由 Raymond 提供後才填）
         clarityId: 'zdjbmlbjca',   // Microsoft Clarity「江夏板橋館 落地頁」（2026-11-14 建立）
-        metaPixelId: '807209556150747'   // Meta 像素「Lai Guan-Ru new 的像素」（商家組合：小白行銷人；2026-11-14 啟用）
+        metaPixelId: '807209556150747',   // Meta 像素「Lai Guan-Ru new 的像素」（商家組合：小白行銷人；2026-11-14 啟用）
+        metaPixelId2: '1961558765011341'   // 第二組 Meta 像素（總監；2026-12-22 加在舊官網，2027-01-01 補到新官網）。要停用就清空
       };
 
       // UTM：進站時存入 sessionStorage，隨每個事件送出
@@ -125,6 +126,6 @@ window.dataLayer = window.dataLayer || [];
           if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
           t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }
         (window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', JX_CONFIG.metaPixelId); fbq('track', 'PageView');
+        fbq('init', JX_CONFIG.metaPixelId); if (JX_CONFIG.metaPixelId2) fbq('init', JX_CONFIG.metaPixelId2); fbq('track', 'PageView');
       }
     
